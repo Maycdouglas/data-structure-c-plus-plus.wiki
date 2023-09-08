@@ -1,0 +1,1 @@
+O intuito deste respositório é armazenar diferentes tipos de estruturas de dados em c++ para serem utilizadas no futuro.
